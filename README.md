@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CARJ730620HBCSZR00
+CARJ730620HBCSZR00
